@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achados & Perdidos</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <h1 class="logo">Achados & Perdidos</h1>
+    </header>
+
+    <main>
+        <div class="content-wrapper">
+            <section id="recent-found-section">
+                <h2>Achados Recentemente</h2>
+                <div id="recent-item-list" class="item-grid">
+                </div>
+            </section>
+
+            <section id="all-lost-section">
+                <h2>Todos objetos perdidos</h2>
+                <div id="all-lost-item-list" class="item-grid">
+                </div>
+            </section>
+        </div>
+
+        <section id="details-view" class="hidden">
+            <button id="back-from-details-btn" class="back-btn">← Voltar</button>
+            <div id="item-details-content">
+            </div>
+        </section>
+
+        <section id="create-view" class="hidden">
+            <button id="back-from-create-btn" class="back-btn">← Voltar</button>
+            <form id="create-form">
+                <div class="photo-upload-container">
+                    <img id="photo-preview" class="photo-preview-image" alt="Prévia da foto">
+                    <label for="photo" class="photo-label">
+                        <span class="plus-icon">+</span> Adicionar foto
+                    </label>
+                    <input type="file" id="photo" name="photo" accept="image/*" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="name">Nome do objeto</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="contact-group input-group">
+                    <label for="contact-phone">Contato</label>
+                    <div class="contact-inputs">
+                        <input type="tel" id="contact-phone" name="contact-phone" placeholder="55+ |">
+                        <input type="email" id="contact-email" name="contact-email" placeholder="@gmail.com">
+                    </div>
+                </div>
+
+                <div class="description-group input-group">
+                    <label for="description">Descrição</label>
+                    <textarea id="description" name="description" placeholder="Descrição..."></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn">Criar Item</button>
+            </form>
+        </section>
+    </main>
+
+    <button id="add-item-float-btn" class="add-item-float-btn">+</button>
+    <footer>
+        
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
